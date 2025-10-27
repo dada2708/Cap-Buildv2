@@ -1,0 +1,18 @@
+{
+	"extends": "../config/base.tsconfig.json",
+	"include": ["src"],
+	"exclude": ["dist", "build", "node_modules"],
+	"compilerOptions": {
+		"rootDir": "src",
+		"baseUrl": ".",
+		"moduleResolution": "bundler",
+		"composite": false,
+		"incremental": false,
+		"outDir": "dist",
+		"noEmit": false,
+		"declaration": true,
+		"paths": {
+			"@/*": ["./src/*"]
+		}
+	}
+}
